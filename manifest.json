@@ -2,7 +2,7 @@
     "manifest_version": 3,
     "name": "Check Pass",
     "version": "2.1.0",
-    "description": "Click the icon to show or hide password fields directly on the active tab.",
+    "description": "Click the icon to show or hide password fields directly on the active tab - by d3v-supriyo",
     "icons": {
         "16": "icon/icon16.png",
         "32": "icon/icon32.png",
